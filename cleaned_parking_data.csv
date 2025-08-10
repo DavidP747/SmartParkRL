@@ -1,0 +1,9 @@
+_id,identifier,name,spaces,free_spaces,opening_times,height_restrictions,price,latitude,longitude,date
+1,1,Paul Street,749,447,"Monday - Saturday 07.30 -00.00, Sunday 11.30 - 00.00",2m,2.30 per hour Flat rate 3.50 from 18.30-24.00,51.900542,-8.475415,2025-07-11T16:10:03
+2,2,North Main Street,330,203,"Monday - Saturday 07.30 - 21.30, Sunday 11.30 - 21.30",2m,1.70 per hour Flat rate 2.00 from 18.30-21.30,51.901008,-8.477804,2025-07-11T16:10:03
+3,9,Black Ash Park & Ride,935,817,Monday - Saturday 06:45 - 20:00,2.1m,5 per day,51.878279,-8.466956,2025-07-11T16:10:01
+4,108,Merchants Quay,710,215,"Monday - Thursday and Saturday 08.00 - 19.00, Friday 08.00 - 21.00, Sunday 12.00 - 18.30",1.98m,3 per hour,51.8995765,-8.4686481,2025-07-11T16:10:02
+5,103,City Hall - Eglington Street,436,108,24-Jul,2m,"2.90 per hour, max. 13 per day",51.896579,-8.464302,2024-12-03T16:10:02
+6,102,Carrolls Quay,376,235,24-Jul,2m,2.80 per hour,51.901788,-8.472013,2025-07-11T16:10:03
+7,104,Saint Finbarr'S,350,177,24-Jul,2m,2.80 per hour,51.896723,-8.482056,2025-07-11T16:10:03
+8,101,Grand Parade,352,113,24-Jul,1.85m,3 per hour,51.896562,-8.474557,2025-07-11T16:10:03
